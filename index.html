@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Tailwind CSS v3 + Font Awesome 6 -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <style>
+        /* smooth scroll & active link highlight */
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 80px;
+        }
+        /* typing cursor animation */
+        .typing-cursor {
+            display: inline-block;
+            width: 2px;
+            margin-left: 2px;
+            background-color: #a3e635;
+            animation: blink 0.8s step-end infinite;
+        }
+        @keyframes blink {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0; }
+        }
+        .nav-link {
+            transition: all 0.2s ease;
+        }
+        body {
+            font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, sans-serif;
+        }
+    </style>
+</head>
+<body class="bg-gray-950 text-gray-200 scroll-smooth">
+
+    <!-- Header / Navigation -->
+    <header class="fixed top-0 left-0 w-full z-50 bg-gray-900/80 backdrop-blur-md border-b border-gray-800 shadow-md">
+        <div class="container mx-auto px-6 md:px-12 py-4 flex justify-between items-center flex-wrap gap-4">
+            <a href="#" class="text-3xl font-bold tracking-tight text-lime-400 hover:text-lime-300 transition">Khairii</a>
+            <nav class="flex flex-wrap justify-center gap-5 md:gap-7 text-sm md:text-base">
+                <a href="#home" class="nav-link text-gray-300 hover:text-lime-400 transition font-medium" data-nav="home">Home</a>
+                <a href="#skills" class="nav-link text-gray-300 hover:text-lime-400 transition font-medium" data-nav="skills">Skills</a>
+                <a href="#education" class="nav-link text-gray-300 hover:text-lime-400 transition font-medium" data-nav="education">Education</a>
+                <a href="#experience" class="nav-link text-gray-300 hover:text-lime-400 transition font-medium" data-nav="experience">Experience</a>
+                <a href="#contact" class="nav-link text-gray-300 hover:text-lime-400 transition font-medium" data-nav="contact">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="pt-20">
+        <!-- ========== HOME SECTION ========== -->
+        <section id="home" class="min-h-screen flex items-center py-16 md:py-24">
+            <div class="container mx-auto px-6 md:px-12">
+                <div class="flex flex-col-reverse md:flex-row items-center gap-12 md:gap-16">
+                    <div class="flex-1 text-center md:text-left">
+                        <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold leading-tight">Hi, It's <span class="text-lime-400">Khairii</span></h1>
+                        <h3 class="text-2xl md:text-3xl font-semibold mt-3 flex items-center justify-center md:justify-start gap-2 flex-wrap">
+                            I'm a <span id="typed-role" class="text-lime-400 border-r-2 border-lime-400 pr-1"></span>
+                        </h3>
+                        <p class="text-gray-400 max-w-lg mt-5 mx-auto md:mx-0 leading-relaxed">
+                        An active Software Engineering Technology student at Padang State Polytechnic with a keen interest in Web Development. Experienced in using Laravel, Tailwind CSS, and MySQL through academic projects and self-study. Quick to adapt, able to work both independently and in a team, and eager to gain real-world experience through internships in relevant fields.
+                        </p>
+                        <div class="flex justify-center md:justify-start gap-5 mt-6">
+                            <a href="https://www.linkedin.com/in/rihan-khairi-812a0628a/" class="text-gray-300 hover:text-lime-400 text-2xl transition transform hover:scale-110"><i class="fa-brands fa-linkedin"></i></a>
+                            <a href="https://github.com/khairii0" class="text-gray-300 hover:text-lime-400 text-2xl transition transform hover:scale-110"><i class="fa-brands fa-github"></i></a>
+                        </div>
+                        <a href="#contact" class="inline-block mt-8 px-8 py-3 bg-lime-500 hover:bg-lime-600 text-gray-900 font-semibold rounded-full shadow-lg transition duration-300 transform hover:-translate-y-1">Contact Me <i class="fa-regular fa-paper-plane ml-2"></i></a>
+                    </div>
+                    <div class="flex-1 flex justify-center">
+                        <div class="relative">
+                            <div class="absolute inset-0 rounded-full bg-lime-400/20 blur-2xl"></div>
+                            <img src="img.jpeg" alt="Khairii profile" class="w-64 h-64 md:w-80 md:h-80 object-cover rounded-full border-4 border-lime-400 shadow-2xl relative z-10">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== SKILLS SECTION (logo-only, no percentages) ========== -->
+        <section id="skills" class="py-20 bg-gray-900/40">
+            <div class="container mx-auto px-6 md:px-12">
+                <div class="text-center mb-12">
+                    <h2 class="text-4xl md:text-5xl font-bold inline-block border-b-4 border-lime-400 pb-2">Technical <span class="text-lime-400">Skills</span></h2>
+                    <p class="text-gray-400 mt-4 max-w-2xl mx-auto">Core technologies & frameworks I work with</p>
+                </div>
+                <!-- Grid: 2 columns on mobile, 3 on md, 4 on large screens -->
+                <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-6 max-w-6xl mx-auto">
+                    
+                    <!-- Laravel & PHP (Native) -->
+                    <div class="bg-gray-800/60 rounded-2xl p-6 backdrop-blur-sm shadow-lg hover:shadow-lime-400/20 transition-all duration-300 text-center group hover:scale-[1.02]">
+                        <div class="flex justify-center gap-3 text-5xl mb-4">
+                            <i class="fab fa-laravel text-red-500 drop-shadow-md"></i>
+                            <i class="fab fa-php text-indigo-400 drop-shadow-md"></i>
+                        </div>
+                        <h3 class="font-semibold text-lg text-gray-200">Laravel & PHP (Native)</h3>
+                    </div>
+
+                    <!-- Tailwind CSS -->
+                    <div class="bg-gray-800/60 rounded-2xl p-6 backdrop-blur-sm shadow-lg hover:shadow-lime-400/20 transition-all duration-300 text-center group hover:scale-[1.02]">
+                        <svg class="w-12 h-12 mx-auto mb-4 text-sky-400 drop-shadow-md" fill="currentColor" viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M9,13.7q1.4-5.6,7-5.6c5.6,0,6.3,4.2,9.1,4.9c2.8,0.7,4.9-1.4,4.9-1.4s-1.4,5.6-7,5.6c-5.6,0-6.3-4.2-9.1-4.9C11.1,12.6,9,14.7,9,14.7z M16,21.3c-5.6,0-6.3-4.2-9.1-4.9c-2.8-0.7-4.9,1.4-4.9,1.4s1.4,5.6,7,5.6c5.6,0,6.3-4.2,9.1-4.9c2.8-0.7,4.9,1.4,4.9,1.4S21.6,21.3,16,21.3z"/>
+                        </svg>
+                        <h3 class="font-semibold text-lg text-gray-200">Tailwind CSS</h3>
+                    </div>
+
+                    <!-- Bootstrap -->
+                    <div class="bg-gray-800/60 rounded-2xl p-6 backdrop-blur-sm shadow-lg hover:shadow-lime-400/20 transition-all duration-300 text-center group hover:scale-[1.02]">
+                        <i class="fab fa-bootstrap text-5xl text-purple-500 mb-4 block drop-shadow-md"></i>
+                        <h3 class="font-semibold text-lg text-gray-200">Bootstrap</h3>
+                    </div>
+
+                    <!-- HTML5 -->
+                    <div class="bg-gray-800/60 rounded-2xl p-6 backdrop-blur-sm shadow-lg hover:shadow-lime-400/20 transition-all duration-300 text-center group hover:scale-[1.02]">
+                        <i class="fab fa-html5 text-5xl text-orange-500 mb-4 block drop-shadow-md"></i>
+                        <h3 class="font-semibold text-lg text-gray-200">HTML5</h3>
+                    </div>
+
+                    <!-- CSS3 -->
+                    <div class="bg-gray-800/60 rounded-2xl p-6 backdrop-blur-sm shadow-lg hover:shadow-lime-400/20 transition-all duration-300 text-center group hover:scale-[1.02]">
+                        <i class="fab fa-css3-alt text-5xl text-blue-500 mb-4 block drop-shadow-md"></i>
+                        <h3 class="font-semibold text-lg text-gray-200">CSS3</h3>
+                    </div>
+
+                    <!-- JavaScript -->
+                    <div class="bg-gray-800/60 rounded-2xl p-6 backdrop-blur-sm shadow-lg hover:shadow-lime-400/20 transition-all duration-300 text-center group hover:scale-[1.02]">
+                        <i class="fab fa-js text-5xl text-yellow-400 mb-4 block drop-shadow-md"></i>
+                        <h3 class="font-semibold text-lg text-gray-200">JavaScript (ES6+)</h3>
+                    </div>
+
+                    <!-- Node.js -->
+                    <div class="bg-gray-800/60 rounded-2xl p-6 backdrop-blur-sm shadow-lg hover:shadow-lime-400/20 transition-all duration-300 text-center group hover:scale-[1.02]">
+                        <i class="fab fa-node text-5xl text-green-500 mb-4 block drop-shadow-md"></i>
+                        <h3 class="font-semibold text-lg text-gray-200">Node.js</h3>
+                    </div>
+
+                    <!-- MySQL -->
+                    <div class="bg-gray-800/60 rounded-2xl p-6 backdrop-blur-sm shadow-lg hover:shadow-lime-400/20 transition-all duration-300 text-center group hover:scale-[1.02]">
+                        <i class="fas fa-database text-5xl text-cyan-400 mb-4 block drop-shadow-md"></i>
+                        <h3 class="font-semibold text-lg text-gray-200">MySQL</h3>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== EDUCATION SECTION ========== -->
+        <section id="education" class="py-20">
+            <div class="container mx-auto px-6 md:px-12">
+                <div class="text-center mb-12">
+                    <h2 class="text-4xl md:text-5xl font-bold inline-block border-b-4 border-lime-400 pb-2">Education <span class="text-lime-400">Journey</span></h2>
+                    <p class="text-gray-400 mt-4">Academic background & professional competencies</p>
+                </div>
+                <div class="flex flex-col md:flex-row gap-8 justify-center max-w-5xl mx-auto">
+                    
+                    <!-- Card 1: D4 Teknologi Rekayasa Perangkat Lunak -->
+                    <div class="bg-gray-800/50 rounded-2xl p-6 md:p-8 flex-1 backdrop-blur-sm border border-gray-700 hover:border-lime-400/40 transition">
+                        <div class="text-lime-400 text-4xl mb-4"><i class="fa-solid fa-graduation-cap"></i></div>
+                        <h3 class="text-2xl font-bold">D4 - Teknologi Rekayasa Perangkat Lunak</h3>
+                        <p class="text-lime-300 text-sm mt-1">Politeknik Negeri Padang | August 2023 – Present</p>
+                        <p class="text-gray-400 mt-3 leading-relaxed">Relevant courses: Web Programming, Algorithms & Data Structures, Software Engineering, Systems Analysis & Design, User Interface Design.</p>
+                    </div>
+                    
+                    <!-- Card 2: SMK Rekayasa Perangkat Lunak -->
+                    <div class="bg-gray-800/50 rounded-2xl p-6 md:p-8 flex-1 backdrop-blur-sm border border-gray-700 hover:border-lime-400/40 transition">
+                        <div class="text-lime-400 text-4xl mb-4"><i class="fa-solid fa-laptop-code"></i></div>
+                        <h3 class="text-2xl font-bold">Rekayasa Perangkat Lunak</h3>
+                        <p class="text-lime-300 text-sm mt-1">SMK Negeri 1 Lintau Buo | July 2020 – June 2023</p>
+                        <p class="text-gray-400 mt-3 leading-relaxed">Relevant subjects: Basic Programming, Database, Object-Oriented Programming (OOP).</p>
+                    </div>
+                    
+                    <!-- Card 3: Sertifikat / Pelatihan Tambahan (Opsional) -->
+                    <div class="bg-gray-800/50 rounded-2xl p-6 md:p-8 flex-1 backdrop-blur-sm border border-gray-700 hover:border-lime-400/40 transition">
+                        <div class="text-lime-400 text-4xl mb-4"><i class="fa-solid fa-certificate"></i></div>
+                        <h3 class="text-2xl font-bold">Sertifikasi</h3>
+                        <p class="text-lime-300 text-sm mt-1">KMIPN</p>
+                        <p class="text-gray-400 mt-3 leading-relaxed">3rd Place in the Poster Category of the VII National Polytechnic Informatics Student Competition (KMIPN)</p>
+                    </div>
+                    
+                </div>
+            </div>
+        </section>
+
+        <!-- ========== experience SECTION ========== -->
+        <section id="experience" class="py-20 bg-gray-900/40">
+            <div class="container mx-auto px-6 md:px-12">
+                <div class="text-center mb-12">
+                    <h2 class="text-4xl md:text-5xl font-bold inline-block border-b-4 border-lime-400 pb-2">Featured <span class="text-lime-400">Projects</span></h2>
+                    <p class="text-gray-400 mt-4">Real-world impact through code and collaboration</p>
+                </div>
+                <div class="max-w-4xl mx-auto space-y-8">
+                    
+                    <!-- Project 1: WasteWorks - Waste Management System -->
+                    <div class="bg-gray-800/70 rounded-2xl p-6 md:p-7 flex flex-col md:flex-row gap-6 backdrop-blur-md border-l-4 border-lime-400 hover:shadow-xl transition">
+                        <div class="md:w-1/4">
+                            <div class="text-lime-400 text-3xl"><i class="fa-solid fa-leaf"></i></div>
+                            <p class="text-sm text-gray-400 mt-1">Mar 2025 – Jun 2025</p>
+                        </div>
+                        <div class="md:w-3/4">
+                            <h3 class="text-2xl font-semibold">WasteWorks – Waste Management System</h3>
+                            <p class="text-lime-300">PBL Project – Backend Developer & Tester (Team of 5)</p>
+                            <ul class="list-disc list-inside text-gray-400 mt-3 space-y-1">
+                                <li>Collaborated with three real community partners (Trash2Move, Ecoahto, Gemilang) to build a digital platform integrating the waste recycling chain in Padang City.</li>
+                                <li>Built backend system using <span class="text-lime-300">Laravel & MySQL</span> managing waste recording flow (in → sort → shred → dry → distribute), product management, open recruitment, complaints, feedback, membership, and news.</li>
+                                <li>Performed black-box functional testing & integration testing on all backend features, reported bugs, and ensured system stability before partner implementation.</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <!-- Project 2: School Financial Management System -->
+                    <div class="bg-gray-800/70 rounded-2xl p-6 md:p-7 flex flex-col md:flex-row gap-6 backdrop-blur-md border-l-4 border-lime-400 hover:shadow-xl transition">
+                        <div class="md:w-1/4">
+                            <div class="text-lime-400 text-3xl"><i class="fa-solid fa-school"></i></div>
+                            <p class="text-sm text-gray-400 mt-1">Aug 2025 – Jan 2026</p>
+                        </div>
+                        <div class="md:w-3/4">
+                            <h3 class="text-2xl font-semibold">School Financial Management System</h3>
+                            <p class="text-lime-300">Academic Project – Fullstack Developer (Institutional Partner : Sekolah Alam IT Al-Kausar)</p>
+                            <ul class="list-disc list-inside text-gray-400 mt-3 space-y-1">
+                                <li>Collaborated with Sekolah Alam IT Al-Kausar as a real institutional partner to develop a school financial information system previously done manually.</li>
+                                <li>Developed backend using <span class="text-lime-300">CodeIgniter 4 & MySQL</span> managing SPP data, payments, salaries, financial reports, and user management with full CRUD, search, and export features (PDF/Excel).</li>
+                                <li>Designed authentication & authorization system with 2 user roles (Admin, Principal) to secure financial data access.</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                    <!-- Project 3: Rice Disease Classification -->
+                    <div class="bg-gray-800/70 rounded-2xl p-6 md:p-7 flex flex-col md:flex-row gap-6 backdrop-blur-md border-l-4 border-lime-400 hover:shadow-xl transition">
+                        <div class="md:w-1/4">
+                            <div class="text-lime-400 text-3xl"><i class="fa-solid fa-seedling"></i></div>
+                            <p class="text-sm text-gray-400 mt-1">May 2026 – Present</p>
+                        </div>
+                        <div class="md:w-3/4">
+                            <h3 class="text-2xl font-semibold">Rice Disease Classification</h3>
+                            <p class="text-lime-300">Capstone Project – Fullstack Developer & Machine Learning Engineer</p>
+                            <ul class="list-disc list-inside text-gray-400 mt-3 space-y-1">
+                                <li>Developed an image-based rice leaf disease classification system using <span class="text-lime-300">EfficientNetB0</span> as feature extractor and <span class="text-lime-300">XGBoost</span> as classifier for 6 disease categories (leaf blast, brown spot, bacterial leaf blight, leaf scald, sheath blight, healthy).</li>
+                                <li>Performed automatic dataset balancing with augmentation (rotation, flip, zoom, brightness) on 3,829 images from Kaggle, achieving >85% validation accuracy.</li>
+                                <li>Built backend API with <span class="text-lime-300">Flask (Python)</span>, MySQL database.</li>
+                            </ul>
+                        </div>
+                    </div>
+                    
+                </div>
+            </div>
+        </section>
+        <!-- ========== CONTACT SECTION ========== -->
+        <section id="contact" class="py-20">
+            <div class="container mx-auto px-6 md:px-12">
+                <div class="text-center mb-12">
+                    <h2 class="text-4xl md:text-5xl font-bold inline-block border-b-4 border-lime-400 pb-2">Let's <span class="text-lime-400">Connect</span></h2>
+                    <p class="text-gray-400 mt-4">Have a project? Let's collaborate. I'm just a message away.</p>
+                </div>
+                <div class="flex flex-col lg:flex-row gap-12 max-w-6xl mx-auto">
+                    <div class="flex-1 bg-gray-800/50 rounded-2xl p-8 backdrop-blur-sm border border-gray-700">
+                        <h3 class="text-2xl font-bold mb-6 flex items-center"><i class="fa-regular fa-address-card text-lime-400 mr-3"></i> Contact Info</h3>
+                        <div class="space-y-5">
+                            <div class="flex items-center gap-4">
+                                <div class="w-12 h-12 bg-lime-400/20 rounded-full flex items-center justify-center text-lime-400 text-xl"><i class="fa-solid fa-phone"></i></div>
+                                <div><p class="text-gray-300 font-medium">+62 812 7505 9613</p><span class="text-xs text-gray-500"></span></div>
+                            </div>
+                            <div class="flex items-center gap-4">
+                                <div class="w-12 h-12 bg-lime-400/20 rounded-full flex items-center justify-center text-lime-400 text-xl"><i class="fa-regular fa-envelope"></i></div>
+                                <div><p class="text-gray-300 font-medium">khairii16000@gmail.com</p><span class="text-xs text-gray-500"></span></div>
+                            </div>
+                            <div class="flex items-center gap-4">
+                                <div class="w-12 h-12 bg-lime-400/20 rounded-full flex items-center justify-center text-lime-400 text-xl"><i class="fa-solid fa-location-dot"></i></div>
+                                <div><p class="text-gray-300 font-medium">Padang, West Sumatra, Indonesia</p></div>
+                            </div>
+                        </div>
+                        <div class="mt-8 flex gap-4">
+                            <a href="#" class="w-10 h-10 rounded-full bg-gray-700 flex items-center justify-center text-gray-300 hover:bg-lime-500 hover:text-gray-900 transition"><i class="fa-brands fa-github"></i></a>
+                            <a href="#" class="w-10 h-10 rounded-full bg-gray-700 flex items-center justify-center text-gray-300 hover:bg-lime-500 hover:text-gray-900 transition"><i class="fa-brands fa-linkedin-in"></i></a>
+                            <a href="#" class="w-10 h-10 rounded-full bg-gray-700 flex items-center justify-center text-gray-300 hover:bg-lime-500 hover:text-gray-900 transition"><i class="fa-brands fa-twitter"></i></a>
+                        </div>
+                    </div>
+                    <div class="flex-1 bg-gray-800/50 rounded-2xl p-8 backdrop-blur-sm border border-gray-700">
+                <h3 class="text-2xl font-bold mb-6 flex items-center"><i class="fa-regular fa-paper-plane text-lime-400 mr-3"></i> Send a Message</h3>
+                <form id="contactForm" class="space-y-5">
+                    <div>
+                        <label class="block text-sm font-medium text-gray-300 mb-1">Your Name</label>
+                        <input type="text" id="userName" required class="w-full px-4 py-3 bg-gray-900 border border-gray-700 rounded-xl focus:border-lime-400 focus:ring-1 focus:ring-lime-400 outline-none transition text-white" placeholder="Abdullah">
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-gray-300 mb-1">Email Address</label>
+                        <input type="email" id="userEmail" required class="w-full px-4 py-3 bg-gray-900 border border-gray-700 rounded-xl focus:border-lime-400 focus:ring-1 focus:ring-lime-400 outline-none transition text-white" placeholder="abdullah@gmail.com">
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-gray-300 mb-1">Message</label>
+                        <textarea id="userMessage" rows="4" required class="w-full px-4 py-3 bg-gray-900 border border-gray-700 rounded-xl focus:border-lime-400 focus:ring-1 focus:ring-lime-400 outline-none transition text-white" placeholder="Hello, I'm interested in working with you..."></textarea>
+                    </div>
+                    <button type="submit" class="w-full py-3 bg-lime-500 hover:bg-lime-600 text-gray-900 font-bold rounded-xl transition transform hover:scale-[1.02] shadow-md flex items-center justify-center gap-2">Send Message <i class="fa-regular fa-message"></i></button>
+                </form>
+            </div>
+
+                </div>
+            </div>
+        </section>
+
+        <footer class="border-t border-gray-800 py-8 mt-10 text-center text-gray-500 text-sm">
+            <p>© 2026 Khairii</p>
+        </footer>
+    </main>
+
+    <script>
+        // Typing effect for home section
+        const roles = ["Full Stack Dev", "UI/UX Designer", "Tech Enthusiast"];
+        let roleIndex = 0, charIndex = 0, isDeleting = false;
+        const typedSpan = document.getElementById("typed-role");
+        function typeEffect() {
+            const currentRole = roles[roleIndex];
+            if (isDeleting) {
+                typedSpan.textContent = currentRole.substring(0, charIndex - 1);
+                charIndex--;
+            } else {
+                typedSpan.textContent = currentRole.substring(0, charIndex + 1);
+                charIndex++;
+            }
+            if (!isDeleting && charIndex === currentRole.length) {
+                isDeleting = true;
+                setTimeout(typeEffect, 1500);
+                return;
+            }
+            if (isDeleting && charIndex === 0) {
+                isDeleting = false;
+                roleIndex = (roleIndex + 1) % roles.length;
+                setTimeout(typeEffect, 200);
+                return;
+            }
+            setTimeout(typeEffect, isDeleting ? 80 : 120);
+        }
+        typeEffect();
+
+        // Active navigation highlight on scroll
+        const sections = document.querySelectorAll("section[id]");
+        const navLinks = document.querySelectorAll(".nav-link");
+        function setActiveLink() {
+            let current = "";
+            const scrollPos = window.scrollY + 120;
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                const sectionHeight = section.offsetHeight;
+                if (scrollPos >= sectionTop && scrollPos < sectionTop + sectionHeight) {
+                    current = section.getAttribute("id");
+                }
+            });
+            navLinks.forEach(link => {
+                link.classList.remove("text-lime-400", "border-b-2", "border-lime-400");
+                link.classList.add("text-gray-300");
+                const href = link.getAttribute("href").substring(1);
+                if (href === current) {
+                    link.classList.remove("text-gray-300");
+                    link.classList.add("text-lime-400", "border-b-2", "border-lime-400");
+                }
+            });
+            if (window.scrollY < 100 && !current) {
+                const homeLink = document.querySelector('.nav-link[href="#home"]');
+                if (homeLink) {
+                    navLinks.forEach(l => l.classList.remove("text-lime-400", "border-b-2"));
+                    homeLink.classList.add("text-lime-400", "border-b-2", "border-lime-400");
+                }
+            }
+        }
+        window.addEventListener("scroll", setActiveLink);
+        window.addEventListener("load", setActiveLink);
+
+        // Smooth scroll for nav links
+        document.querySelectorAll(".nav-link").forEach(link => {
+            link.addEventListener("click", function(e) {
+                const targetId = this.getAttribute("href");
+                if (targetId && targetId !== "#") {
+                    e.preventDefault();
+                    const targetElem = document.querySelector(targetId);
+                    if (targetElem) {
+                        targetElem.scrollIntoView({ behavior: "smooth", block: "start" });
+                    }
+                }
+            });
+        });
+
+        
+
+        // Ensure home active if page loads at top
+        if (window.scrollY === 0) {
+            const homeActive = document.querySelector('.nav-link[href="#home"]');
+            if (homeActive) {
+                navLinks.forEach(l => l.classList.remove("text-lime-400", "border-b-2"));
+                homeActive.classList.add("text-lime-400", "border-b-2", "border-lime-400");
+            }
+        }
+    </script>
+    <script>
+    // Ganti dengan nomor WhatsApp Anda (gunakan kode negara, tanpa tanda +)
+    const whatsappNumber = "6281275059613";
+    
+    // Pastikan DOM sudah loaded
+    document.addEventListener("DOMContentLoaded", function() {
+        const contactForm = document.getElementById("contactForm");
+        
+        if (contactForm) {
+            contactForm.addEventListener("submit", function(e) {
+                e.preventDefault();
+                
+                // Ambil nilai dari form
+                const name = document.getElementById("userName").value.trim();
+                const email = document.getElementById("userEmail").value.trim();
+                const message = document.getElementById("userMessage").value.trim();
+                
+                // Validasi
+                if (!name || !email || !message) {
+                    alert("⚠️ Harap isi semua field terlebih dahulu!");
+                    return;
+                }
+                
+                // Format pesan untuk WhatsApp
+                const whatsappMessage = `Halo! Saya tertarik untuk bekerja sama.%0A%0A*Nama:* ${name}%0A*Email:* ${email}%0A*Pesan:* ${message}%0A%0A-- Dikirim dari Portfolio Website --`;
+                
+                // Buat URL WhatsApp
+                const whatsappURL = `https://wa.me/${whatsappNumber}?text=${whatsappMessage}`;
+                
+                // Buka WhatsApp di tab baru
+                window.open(whatsappURL, "_blank");
+            });
+        }
+    });
+</script>
+
+</body>
+</html>
